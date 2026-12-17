@@ -1,0 +1,28 @@
+Package: SeaDist
+Type: Package
+Title: Marine Distances Between Coastal Sampling Points Avoiding Land
+Version: 0.1.0
+Authors@R:
+    person(given = "Adrià", family = "Antich",
+           role = c("aut", "cre"),
+           email = "a.antich@ceab.csic.es")
+Description: Computes pairwise distances between geographic points travelling
+    only through the sea. When the straight line between two points crosses
+    land, the distance is computed as the least-cost path over a raster in
+    which land cells (from Natural Earth country polygons) act as barriers.
+    Points falling on land are snapped to the nearest sea cell.
+License: GPL (>= 3)
+Encoding: UTF-8
+Depends:
+    R (>= 4.1.0)
+Imports:
+    sf,
+    sp,
+    raster,
+    gdistance,
+    rnaturalearth,
+    rnaturalearthdata
+Suggests:
+    ggplot2
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
